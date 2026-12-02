@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第18回 整列｜デザインアンテナ</title>
+  <meta name="description" content="ページ上のものは、空いている所ではなく、すでにある何かの端に揃えて置きます。見えない線が、まとまりと読む順を示…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/018">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第18回 整列｜デザインアンテナ">
+  <meta property="og:description" content="ページ上のものは、空いている所ではなく、すでにある何かの端に揃えて置きます。見えない線が、まとまりと読む順を示…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/018">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-02">
+  <meta property="article:section" content="レイアウト・グリッド">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="017.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">18</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-02">2026年12月2日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">レイアウト・グリッド</span></p>
+        <h1 class="lesson-title">整列</h1>
+        <p class="title-en" lang="en">Alignment</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/018.png" alt="整列の図。左の「悪い例：空いている所に置いただけ」では、スライドの見出し「調査の概要」が中央揃え、箇条書き3行が左寄り、棒グラフの図が右下に少しずれ、「図1 回答の分布」が右揃え、出典が別の位置にあり、各要素の左端に引いた赤い破線が5本ばらばらに並ぶ。下に「左端が5か所、見出しは中央、図の説明は右」「目がどこから読めばよいか迷う」「『散らかった台所』の状態」。右の「良い例：1本の線に左端を揃えた」では、見出し・箇条書き・出典の左端が1本の緑の破線に揃い、図は本文1行目と上端が揃い、図の説明は図の左端に揃って、破線は2本だけ。下に「左端は1本の線（図は図の線）」「見えない線が、まとまりと読む順を示す」「置く前に『どの端に揃えるか』を決める」。" width="2400" height="1410" decoding="async">
+          <figcaption>要素を空いている所に置くと端がばらける。すでにある何かの端に揃えると、見えない線がまとまりと読む順を示す（スライドは説明用の例です）。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>整列は、ロビン・ウィリアムズ（Robin Williams）が『The Non-Designer&#x27;s Design Book』で挙げた、デザインの4つの基本原則（コントラスト、反復、整列、近接）のひとつです。</p>
+<p>本の第3章は、この原則を「ページ上のものは、どれも適当に置いてはいけない。すべての要素は、ページ上の何か別のものと視覚的なつながりを持つべきだ」（拙訳）と説明します。</p>
+<p>慣れないうちは、文字や図を<strong>空いている所に置きがち</strong>です。ウィリアムズはこれを、カップやお皿があちこちに出しっぱなしの「少し散らかった台所」にたとえています。片づけは大がかりではありません。要素の端を揃えるだけで、<strong>目に見えない線</strong>ができ、ページにまとまりが生まれます。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の左）：見出しは中央揃え、箇条書きは左、図はなんとなく右下、図の説明は右揃え、出典はまた別の位置。左端が5か所にばらけ、どこから読めばよいか目が迷います。</p>
+<p>良い例（図の右）：見出し・箇条書き・出典の左端を<strong>1本の線</strong>に揃え、図は本文1行目と上端を揃え、図の説明は図の左端に揃えます。線は2本だけになり、「左が説明、右が根拠」という構造が一目で分かります。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>次のスライドで、要素を置く前に「どの端に揃えるか」を先に決めてください。PowerPointやKeynoteの配置ガイド（スマートガイド）が出る位置に吸着させるだけでも十分です。</p>
+<p>迷ったら、資料全体で揃え方を1種類（たいていは左揃え）に決め、すべてのスライドで同じにします。中央揃えと左揃えを1枚のなかで混ぜないのが、いちばん手軽な片づけです。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.oreilly.com/library/view/the-non-designers-design/9780133966350/ch03.html">The Non-Designer&#x27;s Design Book, 4th Edition</a>
+            <span class="source-meta">Robin Williams（Peachpit Press） · 2014（Copyright 2015）</span>
+            <span class="source-url">https://www.oreilly.com/library/view/the-non-designers-design/9780133966350/ch03.html</span>
+            <span class="source-note">第3章「Alignment」：原則の定義「Nothing should be placed on the page arbitrarily. Every item should have a visual connection with something else on the page.」、空いている所に置くことによる「slightly-messy-kitchen effect」、4つの基本原則（第1章）</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://opencourses.tru.ca/mod/book/view.php?chapterid=416&amp;id=1131">Module 4 Book: Designing PowerPoint Presentations for All — Alignment</a>
+            <span class="source-meta">Thompson Rivers University OpenCourses</span>
+            <span class="source-url">https://opencourses.tru.ca/mod/book/view.php?chapterid=416&amp;id=1131</span>
+            <span class="source-note">スライドでは揃え方を1つ選び（左揃えが最も一般的）、プレゼン全体で一貫させること、上下・左右の端を揃えること</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="017.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第17回 ジョセフ・アルバースと同時対比</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
