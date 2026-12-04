@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第20回 ヒックの法則｜デザインアンテナ</title>
+  <meta name="description" content="選択肢が多いほど、決めるまでに時間がかかります。数を減らすだけでなく、おすすめを示し、まとめて選びやすくします。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/020">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第20回 ヒックの法則｜デザインアンテナ">
+  <meta property="og:description" content="選択肢が多いほど、決めるまでに時間がかかります。数を減らすだけでなく、おすすめを示し、まとめて選びやすくします。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/020">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:section" content="UXの法則">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="019.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">20</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-04">2026年12月4日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">UXの法則</span></p>
+        <h1 class="lesson-title">ヒックの法則</h1>
+        <p class="title-en" lang="en">Hick&#x27;s Law</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/020.png" alt="ヒックの法則の図。同じ「研究室サイトの入口」を2つ並べる。左の「悪い例：12個を同じ重さで並べる」では、論文・学会発表・尺度・データ・授業・教材・ブログ・ニュース・共同研究・CV・写真・連絡先の12個のボタンが、同じ大きさ・同じ灰色で3列4行に並ぶ。下に「どれも同じ重さ。1つずつ見比べてしまう」「選択肢が増えるほど、決めるまでが長くなる」。右の「良い例：おすすめを1つ、残りは見出しでまとめる」では、緑の大きなボタン「論文を読む →」が上にあり、その下に「研究（学会発表・尺度・データ・共同研究）」「教育（授業・教材）」「近況（ブログ・ニュース・写真）」「連絡（CV・連絡先）」の4つの見出しで残りが小さくまとめられている。下に「まず1つが目に入る。迷ったら見出しで絞る」「数は同じ12個。減らさずに、選びやすくする」。" width="2400" height="1410" decoding="async">
+          <figcaption>選択肢の数は同じ12個のまま、おすすめを1つ目立たせ、残りを見出しでまとめると選びやすくなります。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>ヒックの法則（ヒック＝ハイマンの法則）は、<strong>選択肢が多いほど、どれにするか決めるまでの時間が長くなる</strong>という法則です。名前は、1952年と1953年に選択反応の実験を発表した心理学者ウィリアム・ヒック（W. E. Hick）とレイ・ハイマン（Ray Hyman）に由来します。</p>
+<p>時間の増え方は、選択肢の数に比例するのではなく<strong>対数的</strong>です。数を2倍にしても時間は2倍にならず、数が多いほど1つ増えたぶんの差は小さくなります。</p>
+<p>そのためHCI研究のLiuら（CHI 2020）は、この法則は「少ないほど良い」の根拠にはならないと指摘しています。NN/gのケイティ・シャーウィン（Katie Sherwin）も、長いメニューでもほかの工夫と組み合わせれば使いやすくできると説明しています。大事なのは、数そのものより<strong>選びやすさ</strong>です。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の左）：研究室サイトの入口に、論文・学会発表・尺度・データ・授業…と12個のボタンを同じ大きさ・同じ色で並べる。どれが自分の用事か、読み手は1つずつ見比べることになります。</p>
+<p>良い例（図の右）：同じ12個を残したまま、いちばん多い用事（ここでは「論文を読む」）を1つだけ大きく目立たせ、残りは「研究・教育・近況・連絡」の見出しでまとめる。Laws of UX が挙げる「おすすめの選択肢を目立たせる」の実践です。読み手はまず1つを見て、違えば見出しで絞り込めます。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究サイトのメニューや、スライドの最後のリンク集を見直して、<strong>いちばん選んでほしいもの1つ</strong>を決め、それだけ色と大きさを変えてみてください。残りは3〜4個の見出しにまとめます（第9回の視覚的階層、第14回のチャンク化もあわせてどうぞ）。</p>
+<p>ただし、減らしすぎには注意です。Laws of UX も、単純にしすぎて中身がわからなくならないように、と注意しています。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1080/17470215208416600">On the Rate of Gain of Information</a>
+            <span class="source-meta">W. E. Hick（Quarterly Journal of Experimental Psychology, 4(1), 11–26） · 1952</span>
+            <span class="source-url">https://doi.org/10.1080/17470215208416600</span>
+            <span class="source-note">法則の元になった選択反応時間の実験</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1037/h0056940">Stimulus information as a determinant of reaction time</a>
+            <span class="source-meta">Ray Hyman（Journal of Experimental Psychology, 45(3), 188–196） · 1953</span>
+            <span class="source-url">https://doi.org/10.1037/h0056940</span>
+            <span class="source-note">ヒック＝ハイマンの法則のもう一方の論文</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1145/3313831.3376878">How Relevant is Hick&#x27;s Law for HCI?</a>
+            <span class="source-meta">Wanyu Liu, Julien Gori, Olivier Rioul, Michel Beaudouin-Lafon, Yves Guiard（CHI 2020） · 2020</span>
+            <span class="source-url">https://doi.org/10.1145/3313831.3376878</span>
+            <span class="source-note">反応時間は選択肢の数の対数に関係すること、この法則は「少ないほど良い」の根拠にはならないこと</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.nngroup.com/videos/hicks-law-long-menus/">Hick&#x27;s Law: Designing Long Menu Lists（動画）</a>
+            <span class="source-meta">Katie Sherwin（Nielsen Norman Group） · 2018</span>
+            <span class="source-url">https://www.nngroup.com/videos/hicks-law-long-menus/</span>
+            <span class="source-note">ほかの工夫と組み合わせれば、長いメニューも使いやすくできること</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://lawsofux.com/hicks-law/">Hick’s Law</a>
+            <span class="source-meta">Laws of UX</span>
+            <span class="source-url">https://lawsofux.com/hicks-law/</span>
+            <span class="source-note">おすすめの選択肢を目立たせる、複雑な作業は小さな段階に分ける、単純にしすぎない、などの指針</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="019.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第19回 直接ラベル</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
