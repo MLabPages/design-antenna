@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第21回 モジュラースケール｜デザインアンテナ</title>
+  <meta name="description" content="文字の大きさを思いつきで決めず、ひとつの比率でかけ算・わり算した表から選ぶと、見出しと本文の差がはっきりし、全…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/021">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第21回 モジュラースケール｜デザインアンテナ">
+  <meta property="og:description" content="文字の大きさを思いつきで決めず、ひとつの比率でかけ算・わり算した表から選ぶと、見出しと本文の差がはっきりし、全…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/021">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-05">
+  <meta property="article:section" content="タイポグラフィ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="020.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">21</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-05">2026年12月5日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">タイポグラフィ</span></p>
+        <h1 class="lesson-title">モジュラースケール</h1>
+        <p class="title-en" lang="en">Modular Scale</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/021.png" alt="モジュラースケールの図。同じスライドの文字組みを2つ並べる。左の「悪い例：思いつきの大きさ（2ずつ違う）」では、「研究の目的」26、「背景と問い」24、「なぜ人は推しを応援し続けるのか」22、「※ 先行研究の整理は次のスライド」20と、大きさがほとんど同じに並ぶ。下の「使っている大きさ」には「あ」の字が20・22・24・26の大きさで並び、間に「+2」。下に「どれが見出しか、ひと目でわからない」「差が小さすぎて、大きさの役割が伝わらない」。右の「良い例：1.25倍ずつの表から選ぶ」では、同じ文が49・31・20・16の大きさで並び、見出しがはっきり大きい。下には「あ」の字が16・20・25・31・39・49と段々に大きくなり、間に「×1.25」。下に「大きさの役割が、ひと目でわかる」「基準20に1.25をかけ・わった表から、必要な段だけ使う」。" width="2400" height="1410" decoding="async">
+          <figcaption>思いつきで2ずつ変えるより、1.25倍ずつの表から選ぶほうが、見出し・本文・注の役割がはっきりします。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>モジュラースケールは、<strong>文字の大きさ（や余白）を、ひとつの比率でつくった数の表から選ぶ</strong>方法です。ウェブデザイナーのティム・ブラウン（Tim Brown）は、A List Apart の記事で「意味のある関係でつながった数の並び」と説明し、タイポグラファーのロバート・ブリングハースト（Robert Bringhurst）の「音階のように、あらかじめ用意された調和のとれた比率の組」という言葉を引いています。</p>
+<p>つくり方は簡単です。基準の数（たとえば本文の20）と比率（たとえば1.25）を決め、<strong>かけ算で上の段、わり算で下の段</strong>をつくります。20 × 1.25 = 25、さらに × 1.25 ≒ 31、39、49。下は 20 ÷ 1.25 = 16。表ができたら、必要な段だけ使います。</p>
+<p>ブラウンは記事で黄金比（1:1.618）を例にしていますが、比率は1つに決まっていません。大事なのは、<strong>大きさどうしが同じ比率でつながっていること</strong>です。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の左）：スライドの見出し26、小見出し24、本文22、注20と、思いつきで2ずつ変える。差が小さすぎて、どれが見出しかひと目でわかりません。</p>
+<p>良い例（図の右）：基準20に1.25をかけ・わった表（16・20・25・31・39・49）から、見出し49、小見出し31、本文20、注16を選ぶ。段ごとの役割がはっきりし、ページ全体のリズムもそろいます。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>次のスライドや研究サイトで、本文の大きさを1つ決め、<strong>1.25をかけた数とわった数の表</strong>を電卓で作ってみてください。見出し・小見出し・本文・注は、その表の数からだけ選びます。</p>
+<p>ブラウンが作った計算ツール（modularscale.com）を使えば、基準と比率を入れるだけで表が出ます。差が足りないと感じたら、隣の段ではなく<strong>1段飛ばし</strong>で選ぶのがコツです（第9回の視覚的階層もあわせてどうぞ）。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://alistapart.com/article/more-meaningful-typography/">More Meaningful Typography</a>
+            <span class="source-meta">Tim Brown（A List Apart） · 2011</span>
+            <span class="source-url">https://alistapart.com/article/more-meaningful-typography/</span>
+            <span class="source-note">モジュラースケールの考え方とつくり方。ブリングハーストの定義の引用、黄金比の例</span>
+          </li>
+          <li>
+            <span class="source-title">The Elements of Typographic Style</span>
+            <span class="source-meta">Robert Bringhurst（Hartley &amp; Marks）</span>
+            <span class="source-note">「音階のように、あらかじめ用意された調和のとれた比率の組」という定義の出どころ（上の記事での引用による）</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.modularscale.com/">Modular Scale（計算ツール）</a>
+            <span class="source-meta">Tim Brown</span>
+            <span class="source-url">https://www.modularscale.com/</span>
+            <span class="source-note">基準の数と比率から表をつくるツール</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="020.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第20回 ヒックの法則</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
