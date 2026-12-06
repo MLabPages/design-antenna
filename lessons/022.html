@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第22回 代替テキスト｜デザインアンテナ</title>
+  <meta name="description" content="図に付ける代替テキストには「何の画像か」ではなく「その図で伝えたいこと」を書きます。飾りだけの画像は空にします。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/022">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第22回 代替テキスト｜デザインアンテナ">
+  <meta property="og:description" content="図に付ける代替テキストには「何の画像か」ではなく「その図で伝えたいこと」を書きます。飾りだけの画像は空にします。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/022">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:section" content="アクセシビリティ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="021.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">22</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-06">2026年12月6日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">アクセシビリティ</span></p>
+        <h1 class="lesson-title">代替テキスト</h1>
+        <p class="title-en" lang="en">Alt Text（Text Alternatives）</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/022.png" alt="代替テキストの図。同じ折れ線グラフ「応援投稿の数」（例のデータ。2021年の100から2025年の230へ増える）を左右に並べる。左の「悪い例：何の画像かだけ」は alt=&quot;グラフ&quot; で、読み上げで聞こえるのは「グラフ」だけ。下に「何が言いたい図なのか、伝わらない」。右の「良い例：図の結論を短く」は alt=&quot;応援投稿は、5年で2倍以上に増えた（折れ線グラフ）&quot; で、読み上げでもその文が聞こえる。下に「見えなくても、図の結論が伝わる」。下段は「画像の役割で、書き方を変える（W3C「alt 判断ツリー」を簡略化）」として4つの箱が並ぶ：情報を伝える図は要点を短く、ボタン・リンクの画像は働きを書く（例：印刷）、飾りだけの画像は alt=&quot;&quot; と空にする、複雑なグラフは短い説明＋本文に詳しく。" width="2400" height="1590" decoding="async">
+          <figcaption>「グラフ」とだけ書くより、図の結論を1文で書くほうが、見えない人にも図の言いたいことが届きます。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>代替テキスト（alt）は、画像の代わりに読み上げソフトなどで伝わる文章です。ウェブのアクセシビリティ基準 WCAG 2.2 の達成基準1.1.1（レベルA）は、文字でない情報には<strong>同じ目的を果たすテキスト</strong>を用意するよう求めています。</p>
+<p>W3C の Images Tutorial は、書き方を<strong>画像の役割で変える</strong>よう勧めています。情報を伝える画像には、少なくとも要点を伝える短い説明。リンクやボタンの画像には、見た目ではなく<strong>働き</strong>（例：印刷）。飾りだけの画像は alt=&quot;&quot;（空）にして、読み上げで無視されるようにします。alt そのものを書かないのはだめで、一部の読み上げソフトはファイル名を読んでしまいます。</p>
+<p>グラフや図解のような<strong>複雑な画像</strong>は、短い説明と、本文などに置く詳しい説明の2段構えにします。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の左）：折れ線グラフに alt=&quot;グラフ&quot;。聞こえるのは「グラフ」だけで、何が言いたい図なのかわかりません。</p>
+<p>良い例（図の右）：alt=&quot;応援投稿は、5年で2倍以上に増えた（折れ線グラフ）&quot;。図が見えなくても、その図の結論が伝わります（数値は例のデータです）。細かい値まで伝えたいときは、本文や表に書きます。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究サイトやスライドの図に代替テキストを書くときは、<strong>「この図で一番言いたいことは？」を1文で</strong>書いてみてください。その1文は、図のタイトルやキャプションにもそのまま使えます。</p>
+<p>W3C の Complex Images のページも、本文で「次のグラフは〜を示しています」と図の要点に触れるのを良い習慣としています。飾りだけのイラストは、説明を書かずに空にしてかまいません。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/tutorials/images/">Images Tutorial</a>
+            <span class="source-meta">W3C Web Accessibility Initiative (WAI)</span>
+            <span class="source-url">https://www.w3.org/WAI/tutorials/images/</span>
+            <span class="source-note">画像の役割（情報・飾り・機能・文字画像・複雑な画像など）ごとの代替テキストの書き方</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/tutorials/images/decision-tree/">An alt Decision Tree</a>
+            <span class="source-meta">W3C Web Accessibility Initiative (WAI)</span>
+            <span class="source-url">https://www.w3.org/WAI/tutorials/images/decision-tree/</span>
+            <span class="source-note">どの書き方を選ぶかの判断ツリー（図の下段はこれを簡略化）</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/tutorials/images/decorative/">Decorative Images</a>
+            <span class="source-meta">W3C Web Accessibility Initiative (WAI)</span>
+            <span class="source-url">https://www.w3.org/WAI/tutorials/images/decorative/</span>
+            <span class="source-note">飾りの画像は alt=&quot;&quot;。alt がないとファイル名を読む読み上げソフトがある</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/tutorials/images/complex/">Complex Images</a>
+            <span class="source-meta">W3C Web Accessibility Initiative (WAI)</span>
+            <span class="source-url">https://www.w3.org/WAI/tutorials/images/complex/</span>
+            <span class="source-note">グラフなどは短い説明＋詳しい説明の2段構え。本文で図の要点に触れるのは良い習慣</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html">Understanding Success Criterion 1.1.1: Non-text Content（WCAG 2.2）</a>
+            <span class="source-meta">W3C</span>
+            <span class="source-url">https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html</span>
+            <span class="source-note">達成基準1.1.1（レベルA）の解説</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="021.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第21回 モジュラースケール</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
