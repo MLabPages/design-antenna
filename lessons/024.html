@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第24回 フォン・レストルフ効果｜デザインアンテナ</title>
+  <meta name="description" content="似たものが並ぶ中で、1つだけ違うものは目に入り、記憶にも残ります。強調は「1か所だけ」で効きます。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/024">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第24回 フォン・レストルフ効果｜デザインアンテナ">
+  <meta property="og:description" content="似たものが並ぶ中で、1つだけ違うものは目に入り、記憶にも残ります。強調は「1か所だけ」で効きます。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/024">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:section" content="UXの法則">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="023.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">24</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-08">2026年12月8日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">UXの法則</span></p>
+        <h1 class="lesson-title">フォン・レストルフ効果</h1>
+        <p class="title-en" lang="en">Von Restorff Effect（孤立効果）</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/024.png" alt="フォン・レストルフ効果の図。上段の左「全部ちがう」では、9つの丸がすべて違う色で、どれも目立とうとしてどれも残らない。上段の右「1つだけちがう」では、灰色の丸が8つ並ぶ中に1つだけオレンジの丸があり、その1つに目が行き記憶にも残る。下段の左「悪い例：強調を全部に付けた」は、A〜Eの5本の棒がすべて違う色で、太い枠や「【重要】」「注目！」「必見」の文字まで付いたスライドで、どこを見ればいいか決まらない。下段の右「良い例：強調は1か所だけ」は、見出し「条件Cで、反応がいちばん高い」のもと、灰色の棒の中で条件Cの1本だけをオレンジにし「条件C」のラベルと太字を添えたスライドで、見出しと色の付いた棒が一致する。グラフは説明用の架空の例。" width="2400" height="1635" decoding="async">
+          <figcaption>全部を強調すると、何も目立ちません。ほかをグレーにそろえ、言いたい1か所だけに色を付けます。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>フォン・レストルフ効果は、ドイツの心理学者 Hedwig von Restorff が1933年の論文で報告した現象で、「孤立効果（Isolation Effect）」とも呼ばれます。<strong>似たものが並ぶ中に1つだけ性質の違うものがあると、その1つがよく記憶に残ります。</strong></p>
+<p>UXの法則をまとめた Laws of UX（Jon Yablonski）は、ここからデザインの心得として、<strong>大事な情報や操作は見た目で際立たせる</strong>こと、そして<strong>強調は控えめにして、強調どうしを競わせない</strong>ことを挙げています。また、色だけに頼ると色覚の多様な人や見えにくい人に伝わらないので、色以外の手がかりも添えるよう勧めています。</p>
+<p>つまり「違い」が効くのは、まわりがそろっているときだけです。全部を強調すると、違うものがなくなります。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の左下）：棒ごとに別の色、太い枠、「【重要】」「注目！」「必見」まで付けたスライドです。どれもが目立とうとして競い合い、結局どこを見ればいいのかが決まりません。</p>
+<p>良い例（図の右下）：ほかの棒をグレーにそろえ、言いたい条件Cの1本だけに色を付けました。色に加えて「条件C」のラベルと太字も添えたので、色だけに頼りません。見出しの文と、色の付いた棒が一致しています。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>スライドを作ったら、<strong>強調（色・太字・赤字・枠）がいくつあるか数えてみてください。</strong>1枚につき1か所、多くても2か所まで減らします。</p>
+<p>グラフなら、まず全部をグレーにしてから、言いたい1本だけに色を戻すのが近道です。色を付けたところには、ラベルや太字など色以外の手がかりも1つ添えます。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1007/BF02409636">Über die Wirkung von Bereichsbildungen im Spurenfeld</a>
+            <span class="source-meta">Hedwig von Restorff · 1933</span>
+            <span class="source-url">https://doi.org/10.1007/BF02409636</span>
+            <span class="source-note">Psychologische Forschung, 18, 299–342。似たもの（同種の材料）が単調に並ぶ系列より、そうでない項目のほうがよく再生されることを報告した原論文</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://lawsofux.com/von-restorff-effect/">Von Restorff Effect（Laws of UX）</a>
+            <span class="source-meta">Jon Yablonski</span>
+            <span class="source-url">https://lawsofux.com/von-restorff-effect/</span>
+            <span class="source-note">定義、大事な情報を際立たせる・強調を控えめにする・色だけに頼らないという心得</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="023.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第23回 共通領域</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
