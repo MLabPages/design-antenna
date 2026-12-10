@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第26回 知覚的に均一なカラーマップ｜デザインアンテナ</title>
+  <meta name="description" content="ヒートマップや地図の色は、虹色ではなく「明るさが一方向に変わる」カラーマップで。データの変化がそのまま見えます。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/026">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第26回 知覚的に均一なカラーマップ｜デザインアンテナ">
+  <meta property="og:description" content="ヒートマップや地図の色は、虹色ではなく「明るさが一方向に変わる」カラーマップで。データの変化がそのまま見えます。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/026">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta property="article:section" content="色彩">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="025.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">26</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-10">2026年12月10日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">色彩</span></p>
+        <h1 class="lesson-title">知覚的に均一なカラーマップ</h1>
+        <p class="title-en" lang="en">Perceptually Uniform Colormap</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/026.png" alt="知覚的に均一なカラーマップの図。同じなめらかな山の形のデータを2つのカラーマップで塗って比べている。上段「悪い例：jet（虹色）」は、カラー版では青から水色・黄・赤へ変わり、黄や水色のところに境目が見える。白黒にした版では山の頂上が暗くなりドーナツ形に見える。明るさ（L*）のグラフは途中で上がって下がる。「明るさが上下する」「黄・水色に境目が見える」「白黒では山の形が崩れる」と添えてある。下段「良い例：viridis」は、紫から青緑・黄へ変わり、白黒にしても山の形がそのまま読める。明るさのグラフは低い値から高い値へ一直線に上がる。「明るさが一方向に増える」「なめらかな変化はなめらかに」「白黒でも、色覚の違いがあっても読める」と添えてある。下に「色相ではなく『明るさの順』で量を表すカラーマップを選ぶ」とまとめてある。" width="2400" height="2085" decoding="async">
+          <figcaption>同じデータでも、虹色（jet）では明るさが上下してデータにない境目が見えます。viridis は明るさが一方向に増えるので、白黒でも山の形が読めます。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>ヒートマップや地図のように、量の大小を色で表すときに使う色の並びを<strong>カラーマップ</strong>と呼びます。</p>
+<p><strong>知覚的に均一なカラーマップ</strong>とは、データが同じだけ変わると、見た目の色も同じだけ変わって見えるように作られたものです。matplotlib の公式ドキュメントは、人は色相（色み）の変化よりも<strong>明るさの変化</strong>のほうを、データの変化としてよく読み取れるとし、明るさが一方向に増えていくカラーマップをすすめています。代表例が viridis です。</p>
+<p>反対に、科学の図でいまも広く使われている虹色（jet など）は、途中で明るさが上がったり下がったりします。Crameri らは Nature Communications の論文（2020）で、こうしたカラーマップはデータにない境目を見せてデータをゆがめ、色覚に多様性のある人や白黒印刷では読めなくなると指摘しています。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>悪い例（図の上）：なめらかな山の形のデータを jet（虹色）で塗りました。黄色や水色のところに、データにはない「境目」が見えます。白黒にすると、山の頂上が暗くなってドーナツ形に見え、どこがいちばん高いのか分からなくなります。右のグラフのとおり、明るさが途中で上がって下がるためです。</p>
+<p>良い例（図の下）：同じデータを viridis で塗りました。明るさが低い値から高い値へ一方向に増えるので、なめらかな変化はなめらかに見え、白黒にしても山の形がそのまま読めます。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>次にヒートマップや分布図を作るときは、<strong>カラーマップを viridis などの「知覚的に均一」なものに変えてください。</strong>matplotlib では viridis が標準で、R の ggplot2 でも scale_fill_viridis_c() で使えます。</p>
+<p>迷ったら、<strong>図を一度白黒にして確かめましょう。</strong>白黒でも低い・高いの順が読めれば、色覚の違いがある人にも、白黒印刷でも伝わります。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.nature.com/articles/s41467-020-19160-7">The misuse of colour in science communication</a>
+            <span class="source-meta">Fabio Crameri, Grace E. Shephard, Philip J. Heron · 2020</span>
+            <span class="source-url">https://www.nature.com/articles/s41467-020-19160-7</span>
+            <span class="source-note">Nature Communications 11, 5444。虹色（jet）などのカラーマップがデータをゆがめ、色覚の多様性や白黒で読めなくなることを示し、知覚的に均一なカラーマップをすすめる</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://matplotlib.org/stable/users/explain/colors/colormaps.html">Choosing Colormaps in Matplotlib</a>
+            <span class="source-meta">Matplotlib Development Team</span>
+            <span class="source-url">https://matplotlib.org/stable/users/explain/colors/colormaps.html</span>
+            <span class="source-note">人は色相より明るさ（L*）の変化をデータの変化として読み取りやすいとし、明るさが単調に増えるカラーマップ（viridis など）を紹介</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="025.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第25回 ロゴのアイソレーション</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
