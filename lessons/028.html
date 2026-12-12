@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第28回 コントラスト比｜デザインアンテナ</title>
+  <meta name="description" content="文字と背景の明るさの差は、目分量でなく「比」で確かめられます。本文は 4.5 : 1 以上、大きい文字は 3…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/028">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第28回 コントラスト比｜デザインアンテナ">
+  <meta property="og:description" content="文字と背景の明るさの差は、目分量でなく「比」で確かめられます。本文は 4.5 : 1 以上、大きい文字は 3…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/028">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta property="article:section" content="アクセシビリティ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="027.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">28</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-12">2026年12月12日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">アクセシビリティ</span></p>
+        <h1 class="lesson-title">コントラスト比</h1>
+        <p class="title-en" lang="en">Contrast Ratio</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/028.png" alt="コントラスト比の図。上段「白い背景に、灰色の文字を置くと」では、「本文」という文字を5段階の灰色で並べ、それぞれのコントラスト比を示す。#C4C4C4 は 1.74 : 1 で「読みにくい」、#949494 は 3.03 : 1 で「大きい文字だけOK」、#767676 は 4.54 : 1、#595959 は 7 : 1、#1F2430 は 15.51 : 1 で、いずれも「本文もOK」。#949494 と #767676 のあいだに「ここが 4.5 : 1 の境目」という線があり、「大きい文字（18pt以上／太字14pt以上）は 3 : 1 以上」と注記がある。下段の左「悪い例：薄い灰色と淡い黄色」は、「結果：体験が長いほど愛着が強まった」というスライドで、箇条書きが薄い灰色（2.16 : 1、不足）、「効果量 d = 0.6」が淡い黄色（1.67 : 1、不足）。下段の右「良い例：濃い色で、比を確かめた」は同じスライドで、箇条書きが濃い灰色（7 : 1、OK）、効果量が濃いオレンジ（5.43 : 1、OK）。下に「『なんとなく見える』で決めず、比を測る。本文は 4.5 : 1 以上」とまとめてある。スライドの文面は説明用の架空のもの。" width="2400" height="2160" decoding="async">
+          <figcaption>白背景の灰色文字は #767676 あたりが本文の境目です。色を決めたら、コントラスト比を数字で確かめます。比はWCAG 2.2の定義どおりコードで計算しています。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p><strong>コントラスト比</strong>は、文字と背景の明るさの差を数字で表したものです。ウェブのアクセシビリティの国際基準 WCAG 2.2 では、2つの色の「相対輝度」から計算し、同じ色どうしの 1 : 1 から、白と黒の 21 : 1 までの値になります。</p>
+<p>WCAG 2.2 の達成基準 1.4.3（レベルAA）は、文字と背景のコントラスト比を<strong>少なくとも 4.5 : 1</strong> にすることを求めています。<strong>大きい文字</strong>（18ポイント以上、または太字で14ポイント以上）は、線が太く読みやすいので <strong>3 : 1 以上</strong>でよいとされています。ロゴの文字や、純粋な飾りの文字は対象外です。</p>
+<p>W3C の解説は、この基準のねらいを、中程度のロービジョンの人やコントラストを感じとりにくい人が、支援技術を使わなくても読めるようにすることだと説明しています。そして、読みやすい明暗の差は、ほかのすべての読み手にも必要だとしています。グラフの線やアイコンなど、文字でないものには、別の達成基準 1.4.11 で 3 : 1 以上が求められています。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の上段：白い背景に、同じ「本文」を5段階の灰色で置きました。#C4C4C4 は 1.74 : 1 で読みにくく、#949494 は 3.03 : 1 で大きい文字だけが基準を満たします。#767676 で 4.54 : 1 となり、ここが本文の境目です。#595959 は 7 : 1 です（比は小数第2位までで切り捨てて表示）。</p>
+<p>悪い例（図の左下）：研究発表のスライドで、箇条書きを薄い灰色（2.16 : 1）、強調したい数字を淡い黄色（1.67 : 1）にしたものです。上品に見えても、いちばん伝えたい数字がいちばん読みにくくなっています。</p>
+<p>良い例（図の右下）：箇条書きを #595959（7 : 1）、強調の数字を濃いオレンジ（5.43 : 1）にしました。色の印象は残したまま、どちらも 4.5 : 1 を超えています。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>スライドやサイトで、灰色の文字や淡い色の強調を使うときは、<strong>色を決めたら一度コントラスト比を測ってください。</strong>WebAIM の Contrast Checker のような無料ツールに、文字色と背景色のカラーコードを入れるだけで数値が出ます。</p>
+<p>目安は、本文なら 4.5 : 1 以上、大きな見出しなら 3 : 1 以上です。白背景の灰色なら、#767676 より濃くすれば本文にも使えます。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>
+            <span class="source-meta">W3C · 2023</span>
+            <span class="source-url">https://www.w3.org/TR/WCAG22/</span>
+            <span class="source-note">達成基準 1.4.3 Contrast (Minimum)、1.4.11 Non-text Contrast、コントラスト比と相対輝度の定義</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">Understanding Success Criterion 1.4.3: Contrast (Minimum)</a>
+            <span class="source-meta">W3C Web Accessibility Initiative</span>
+            <span class="source-url">https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html</span>
+            <span class="source-note">4.5 : 1 と 3 : 1 の基準、大きい文字（18ポイント／太字14ポイント）の扱い、ロゴや飾りの例外、基準のねらい</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://webaim.org/resources/contrastchecker/">Contrast Checker</a>
+            <span class="source-meta">WebAIM</span>
+            <span class="source-url">https://webaim.org/resources/contrastchecker/</span>
+            <span class="source-note">文字色と背景色からコントラスト比を確かめる無料ツール</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="027.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第27回 閉合</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
