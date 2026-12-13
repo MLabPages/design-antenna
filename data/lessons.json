@@ -922,6 +922,50 @@
       "image": "images/028.png",
       "imageAlt": "コントラスト比の図。上段「白い背景に、灰色の文字を置くと」では、「本文」という文字を5段階の灰色で並べ、それぞれのコントラスト比を示す。#C4C4C4 は 1.74 : 1 で「読みにくい」、#949494 は 3.03 : 1 で「大きい文字だけOK」、#767676 は 4.54 : 1、#595959 は 7 : 1、#1F2430 は 15.51 : 1 で、いずれも「本文もOK」。#949494 と #767676 のあいだに「ここが 4.5 : 1 の境目」という線があり、「大きい文字（18pt以上／太字14pt以上）は 3 : 1 以上」と注記がある。下段の左「悪い例：薄い灰色と淡い黄色」は、「結果：体験が長いほど愛着が強まった」というスライドで、箇条書きが薄い灰色（2.16 : 1、不足）、「効果量 d = 0.6」が淡い黄色（1.67 : 1、不足）。下段の右「良い例：濃い色で、比を確かめた」は同じスライドで、箇条書きが濃い灰色（7 : 1、OK）、効果量が濃いオレンジ（5.43 : 1、OK）。下に「『なんとなく見える』で決めず、比を測る。本文は 4.5 : 1 以上」とまとめてある。スライドの文面は説明用の架空のもの。",
       "imageCaption": "白背景の灰色文字は #767676 あたりが本文の境目です。色を決めたら、コントラスト比を数字で確かめます。比はWCAG 2.2の定義どおりコードで計算しています。"
+    },
+    {
+      "number": 29,
+      "date": "2026-12-13",
+      "title": "シグナリング原則",
+      "titleEn": "Signaling Principle",
+      "category": "プレゼン・スライドのデザイン",
+      "summary": "「どこが大事か」を色・太字・矢印などの合図で示すと、資料は伝わりやすくなります。ただし合図は絞ってこそ効きます。",
+      "what": "**シグナリング原則**（合図の原則。cueing principle とも呼ばれます）は、教材に「どこが大事か」「どういう構造か」を示す合図を加えると学びやすくなる、というマルチメディア学習研究の知見です。合図とは、色の強調、太字、矢印、見出し、「ポイントは3つです」のような前置きなどです。\n\nvan Gog（2014）は、学習者の注意を関連する要素へ導いたり、内容の構成を際立たせたりする手がかりを加えると、教材がより効果的になると整理しています。Mayer と Fiorella（2014）は、これを「本筋と関係のない処理を減らす」ための原則の一つに位置づけています。\n\nSchneider ら（2018）のメタ分析（103研究、参加者12,201人）では、合図は内容の再生（g = 0.53）と応用（転移、g = 0.33）の両方にプラスの効果を示しました。一方で、合図がかえって気を散らす場合もあると指摘されており、**合図は絞ってこそ効く**と考えるのが実用的です。",
+      "example": "図の①（悪い例）：棒グラフに「結果」とだけ書いたスライドです。Cがいちばん高いことは読み取れますが、話し手が何を言いたいのかは、聞き手が自分で探すことになります。\n\n図の②（悪い例）：見出しを赤字・黄色の背景・下線で飾り、4本の棒をすべて別の色にし、矢印や丸を何か所にも付けました。合図が多すぎて、どれが本当の要点かがかえって埋もれます。\n\n図の③（良い例）：見出しを「結果：Cが最も高い」と言い切り、その言葉と棒Cだけを同じ緑にしました。ほかの棒は淡い灰色に下げています。合図が1種類・1か所なので、目が迷わず要点へ向かいます（数値は説明用の架空のものです）。",
+      "tip": "明日のスライドで、グラフや表のある1枚を選び、**「いちばん見てほしい1点」だけに色を付け、ほかは灰色に下げてみてください。**見出しにはその1点を言葉で書き、同じ色を使うと、言葉と図がつながります。\n\n強調の色や矢印は、1枚につき1〜2か所までを自分の目安にすると、合図が合図として働きます。",
+      "sources": [
+        {
+          "title": "The Signaling (or Cueing) Principle in Multimedia Learning",
+          "author": "Tamara van Gog",
+          "year": "2014",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/signaling-or-cueing-principle-in-multimedia-learning/E1DB12F23DEC7C6BABF198FB991523F4",
+          "note": "R. E. Mayer 編『The Cambridge Handbook of Multimedia Learning』第2版 第11章。原則の定義"
+        },
+        {
+          "title": "Principles for Reducing Extraneous Processing in Multimedia Learning: Coherence, Signaling, Redundancy, Spatial Contiguity, and Temporal Contiguity Principles",
+          "author": "Richard E. Mayer, Logan Fiorella",
+          "year": "2014",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning-coherence-signaling-redundancy-spatial-contiguity-and-temporal-contiguity-principles/CD5B7AE1279A9AB81F8EEBB53DBEC86E",
+          "note": "同書 第12章。本筋と関係のない処理を減らす原則の一つとしての位置づけ"
+        },
+        {
+          "title": "A meta-analysis of how signaling affects learning with media",
+          "author": "Sascha Schneider, Maik Beege, Steve Nebel, Günter Daniel Rey",
+          "year": "2018",
+          "url": "https://doi.org/10.1016/j.edurev.2017.11.001",
+          "note": "Educational Research Review, 23, 1–24。103研究・12,201人のメタ分析"
+        },
+        {
+          "title": "Gestaltung von Lernmaterial: Wie Hervorhebungen den Lernerfolg beeinflussen",
+          "author": "Clearinghouse Unterricht（ミュンヘン工科大学）",
+          "year": "2018",
+          "url": "https://www.clearinghouse.edu.tum.de/lehrstrategien/gestaltung-von-lernmaterial-wie-hervorhebungen-den-lernerfolg-beeinflussen/",
+          "note": "Schneider ら（2018）のドイツ語の解説。効果量（再生 g = 0.53、転移 g = 0.33）と、合図が気を散らす場合もあるという指摘"
+        }
+      ],
+      "image": "images/029.png",
+      "imageAlt": "シグナリング原則の図。同じ棒グラフ（A・B・C・Dの4本、Cがいちばん高い）のスライドを3通り並べている。①「合図なし」は見出しが「結果」だけで、棒はすべて同じ灰色。下に×と「どこを見ればよいかわからない」。②「合図だらけ」は見出し「結果：Cが最も高い！」が赤字・黄色の背景・下線つきで、4本の棒がすべて別の色、矢印2本・丸・星があちこちに付いている。下に×と「目が散って要点が埋もれる」。③「要点に合図を1つ」は見出し「結果：Cが最も高い」の後半と棒Cだけが緑で、ほかの棒は淡い灰色、Cの上にだけ値80がある。下に○と「目が自然に要点へ向かう」。下部に「合図は『いちばん見てほしい1点』に。色・太字・矢印で、目の行き先を示す」とまとめ、数値は説明用の架空のものと注記している。",
+      "imageCaption": "同じグラフでも、合図がないと要点を探させ、合図が多すぎると要点が埋もれます。見てほしい1点にだけ、見出しと同じ色で合図を置きます。数値は説明用の架空のものです。"
     }
   ]
 }

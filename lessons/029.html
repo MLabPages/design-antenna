@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第29回 シグナリング原則｜デザインアンテナ</title>
+  <meta name="description" content="「どこが大事か」を色・太字・矢印などの合図で示すと、資料は伝わりやすくなります。ただし合図は絞ってこそ効きます。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/029">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第29回 シグナリング原則｜デザインアンテナ">
+  <meta property="og:description" content="「どこが大事か」を色・太字・矢印などの合図で示すと、資料は伝わりやすくなります。ただし合図は絞ってこそ効きます。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/029">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-13">
+  <meta property="article:section" content="プレゼン・スライドのデザイン">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="028.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">29</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-13">2026年12月13日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">プレゼン・スライドのデザイン</span></p>
+        <h1 class="lesson-title">シグナリング原則</h1>
+        <p class="title-en" lang="en">Signaling Principle</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/029.png" alt="シグナリング原則の図。同じ棒グラフ（A・B・C・Dの4本、Cがいちばん高い）のスライドを3通り並べている。①「合図なし」は見出しが「結果」だけで、棒はすべて同じ灰色。下に×と「どこを見ればよいかわからない」。②「合図だらけ」は見出し「結果：Cが最も高い！」が赤字・黄色の背景・下線つきで、4本の棒がすべて別の色、矢印2本・丸・星があちこちに付いている。下に×と「目が散って要点が埋もれる」。③「要点に合図を1つ」は見出し「結果：Cが最も高い」の後半と棒Cだけが緑で、ほかの棒は淡い灰色、Cの上にだけ値80がある。下に○と「目が自然に要点へ向かう」。下部に「合図は『いちばん見てほしい1点』に。色・太字・矢印で、目の行き先を示す」とまとめ、数値は説明用の架空のものと注記している。" width="2400" height="1680" decoding="async">
+          <figcaption>同じグラフでも、合図がないと要点を探させ、合図が多すぎると要点が埋もれます。見てほしい1点にだけ、見出しと同じ色で合図を置きます。数値は説明用の架空のものです。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p><strong>シグナリング原則</strong>（合図の原則。cueing principle とも呼ばれます）は、教材に「どこが大事か」「どういう構造か」を示す合図を加えると学びやすくなる、というマルチメディア学習研究の知見です。合図とは、色の強調、太字、矢印、見出し、「ポイントは3つです」のような前置きなどです。</p>
+<p>van Gog（2014）は、学習者の注意を関連する要素へ導いたり、内容の構成を際立たせたりする手がかりを加えると、教材がより効果的になると整理しています。Mayer と Fiorella（2014）は、これを「本筋と関係のない処理を減らす」ための原則の一つに位置づけています。</p>
+<p>Schneider ら（2018）のメタ分析（103研究、参加者12,201人）では、合図は内容の再生（g = 0.53）と応用（転移、g = 0.33）の両方にプラスの効果を示しました。一方で、合図がかえって気を散らす場合もあると指摘されており、<strong>合図は絞ってこそ効く</strong>と考えるのが実用的です。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の①（悪い例）：棒グラフに「結果」とだけ書いたスライドです。Cがいちばん高いことは読み取れますが、話し手が何を言いたいのかは、聞き手が自分で探すことになります。</p>
+<p>図の②（悪い例）：見出しを赤字・黄色の背景・下線で飾り、4本の棒をすべて別の色にし、矢印や丸を何か所にも付けました。合図が多すぎて、どれが本当の要点かがかえって埋もれます。</p>
+<p>図の③（良い例）：見出しを「結果：Cが最も高い」と言い切り、その言葉と棒Cだけを同じ緑にしました。ほかの棒は淡い灰色に下げています。合図が1種類・1か所なので、目が迷わず要点へ向かいます（数値は説明用の架空のものです）。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>明日のスライドで、グラフや表のある1枚を選び、<strong>「いちばん見てほしい1点」だけに色を付け、ほかは灰色に下げてみてください。</strong>見出しにはその1点を言葉で書き、同じ色を使うと、言葉と図がつながります。</p>
+<p>強調の色や矢印は、1枚につき1〜2か所までを自分の目安にすると、合図が合図として働きます。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/signaling-or-cueing-principle-in-multimedia-learning/E1DB12F23DEC7C6BABF198FB991523F4">The Signaling (or Cueing) Principle in Multimedia Learning</a>
+            <span class="source-meta">Tamara van Gog · 2014</span>
+            <span class="source-url">https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/signaling-or-cueing-principle-in-multimedia-learning/E1DB12F23DEC7C6BABF198FB991523F4</span>
+            <span class="source-note">R. E. Mayer 編『The Cambridge Handbook of Multimedia Learning』第2版 第11章。原則の定義</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning-coherence-signaling-redundancy-spatial-contiguity-and-temporal-contiguity-principles/CD5B7AE1279A9AB81F8EEBB53DBEC86E">Principles for Reducing Extraneous Processing in Multimedia Learning: Coherence, Signaling, Redundancy, Spatial Contiguity, and Temporal Contiguity Principles</a>
+            <span class="source-meta">Richard E. Mayer, Logan Fiorella · 2014</span>
+            <span class="source-url">https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning-coherence-signaling-redundancy-spatial-contiguity-and-temporal-contiguity-principles/CD5B7AE1279A9AB81F8EEBB53DBEC86E</span>
+            <span class="source-note">同書 第12章。本筋と関係のない処理を減らす原則の一つとしての位置づけ</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1016/j.edurev.2017.11.001">A meta-analysis of how signaling affects learning with media</a>
+            <span class="source-meta">Sascha Schneider, Maik Beege, Steve Nebel, Günter Daniel Rey · 2018</span>
+            <span class="source-url">https://doi.org/10.1016/j.edurev.2017.11.001</span>
+            <span class="source-note">Educational Research Review, 23, 1–24。103研究・12,201人のメタ分析</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.clearinghouse.edu.tum.de/lehrstrategien/gestaltung-von-lernmaterial-wie-hervorhebungen-den-lernerfolg-beeinflussen/">Gestaltung von Lernmaterial: Wie Hervorhebungen den Lernerfolg beeinflussen</a>
+            <span class="source-meta">Clearinghouse Unterricht（ミュンヘン工科大学） · 2018</span>
+            <span class="source-url">https://www.clearinghouse.edu.tum.de/lehrstrategien/gestaltung-von-lernmaterial-wie-hervorhebungen-den-lernerfolg-beeinflussen/</span>
+            <span class="source-note">Schneider ら（2018）のドイツ語の解説。効果量（再生 g = 0.53、転移 g = 0.33）と、合図が気を散らす場合もあるという指摘</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="028.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第28回 コントラスト比</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
