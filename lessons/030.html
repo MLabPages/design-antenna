@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第30回 比例インクの原則｜デザインアンテナ</title>
+  <meta name="description" content="棒や塗りつぶしの面積は、値に比例させます。棒グラフの軸は0から始めるのが基本です。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/030">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第30回 比例インクの原則｜デザインアンテナ">
+  <meta property="og:description" content="棒や塗りつぶしの面積は、値に比例させます。棒グラフの軸は0から始めるのが基本です。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/030">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-14">
+  <meta property="article:section" content="データ可視化">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="029.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">30</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-14">2026年12月14日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">データ可視化</span></p>
+        <h1 class="lesson-title">比例インクの原則</h1>
+        <p class="title-en" lang="en">Principle of Proportional Ink</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/030.png" alt="比例インクの原則の図。Aが92、Bが96という同じ値を3通りに描いている。①「棒の軸が90から」は縦軸が90から始まる棒グラフで、Bの棒がAの約3倍の長さに見え、×と「BがAの約3倍に見えてしまう」。②「棒の軸は0から」は縦軸0〜100の棒グラフで、2本の棒はほぼ同じ長さ、○と「実際の差は約4%、見た目と値が一致」。③「差を見るなら点で」は縦軸90〜97のドットプロットで、○と「点なら軸を絞ってよい、差がはっきり読める」。値は説明用の架空のもの。" width="2400" height="1590" decoding="async">
+          <figcaption>同じ92と96でも、棒の軸を途中から始めると差が約3倍に見えます。棒は0から、差を見せたいなら点で。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p><strong>比例インクの原則</strong>は、グラフで塗りつぶした領域（棒や面）の大きさを、それが表す値に比例させる、という決まりです。Bergstrom と West（2016）が名づけ、「値を示すのに使うインクの量は、値そのものに比例すべき」と説明しています。もとになっているのは、Tufte（1983）の「グラフ上で実際に測れる量は、表す数量に正比例すべき」という考え方です。</p>
+<p>Wilke（2019）によると、棒グラフは値を棒の端だけでなく<strong>棒の長さでも</strong>表しています。そのため0以外から棒を始めると、端の位置と長さが別々の値を語る、矛盾した図になります。人は端の目盛りより棒の長さのほうを見てしまうので、差が大げさに伝わります。結論は「線形の軸では、棒は必ず0から」です。</p>
+<p>一方、点や折れ線は位置だけで値を表すので、軸に0を含めなくてもかまいません。小さな差を見せたいときは、棒の軸を切るのではなく、点で描くか、差そのものを棒にします。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の①（悪い例）：Aが92、Bが96の棒グラフで、縦軸を90から始めました。棒の長さは2と6になり、BがAの約3倍あるように見えます。Bergstrom と West は、実際の値は約1.08倍なのに棒のインクは約2.7倍、という実在の雇用統計のグラフを例に挙げています。</p>
+<p>図の②（良い例）：同じ値を0から始まる軸で描きました。実際の差は約4%で、見た目の印象と値が一致します。</p>
+<p>図の③（良い例）：差をはっきり見せたいときは、棒をやめて点にします。点は位置だけで値を表すので、軸を90〜97に絞っても誤解を生みません（数値は説明用の架空のものです）。</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>明日の資料で棒グラフを1枚選び、<strong>縦軸が0から始まっているか</strong>を確かめてください。途中から始まっていたら、0から描き直すか、点（ドットプロット）や折れ線に替えます。</p>
+<p>「差」を伝えたいなら、差そのもの（例：+4ポイント）を0から始まる棒にするのも手です。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.callingbullshit.org/tools/tools_proportional_ink.html">The Principle of Proportional Ink</a>
+            <span class="source-meta">Carl T. Bergstrom, Jevin D. West · 2016</span>
+            <span class="source-url">https://www.callingbullshit.org/tools/tools_proportional_ink.html</span>
+            <span class="source-note">Calling Bullshit。原則の名づけと定義、Tufte（1983, p.56）の引用、1.08倍が2.7倍に見える雇用統計グラフの例</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://clauswilke.com/dataviz/proportional-ink.html">Fundamentals of Data Visualization, 17 The principle of proportional ink</a>
+            <span class="source-meta">Claus O. Wilke · 2019</span>
+            <span class="source-url">https://clauswilke.com/dataviz/proportional-ink.html</span>
+            <span class="source-note">O&#x27;Reilly。棒は端と長さの両方で値を表すこと、「線形の軸では棒は必ず0から」、差を棒で示す方法</span>
+          </li>
+          <li>
+            <span class="source-title">The Visual Display of Quantitative Information</span>
+            <span class="source-meta">Edward R. Tufte · 1983</span>
+            <span class="source-note">Graphics Press。p.56 の原則（Bergstrom と West 2016 による引用で確認）</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="029.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第29回 シグナリング原則</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
