@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://design-antenna.mlabcraft.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://design-antenna.mlabcraft.com/lessons/001</loc>
@@ -119,5 +119,9 @@
   <url>
     <loc>https://design-antenna.mlabcraft.com/lessons/029</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://design-antenna.mlabcraft.com/lessons/030</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
