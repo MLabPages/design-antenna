@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第31回 ヤコブの法則｜デザインアンテナ</title>
+  <meta name="description" content="人はよそのサイトで覚えた「型」を持ち込みます。操作の型は慣習にそろえ、個性は中身で出します。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/031">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第31回 ヤコブの法則｜デザインアンテナ">
+  <meta property="og:description" content="人はよそのサイトで覚えた「型」を持ち込みます。操作の型は慣習にそろえ、個性は中身で出します。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/031">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-15">
+  <meta property="article:section" content="UXの法則">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="030.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">31</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-15">2026年12月15日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">UXの法則</span></p>
+        <h1 class="lesson-title">ヤコブの法則</h1>
+        <p class="title-en" lang="en">Jakob&#x27;s Law</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/031.png" alt="ヤコブの法則の図。架空の研究室サイト「M Lab」を2通りに描いている。左「×独自の配置」は、ロゴが画面の中央、本文中のリンク「論文一覧」が黒字で下線なし、メニューが右下の丸いボタン。注記は「ロゴが中央：トップへ戻る場所が見つからない」「リンクが黒字：どこを押せるか分からない」「メニューが右下：いつもの場所を探してしまう」。右「○見慣れた配置」は、ロゴが左上、上部右に「研究・論文・メンバー」と検索アイコン、リンク「論文一覧」は青字に下線。注記は「ロゴは左上：押せばトップへ戻れる」「リンクは色と下線：押せる場所がすぐ分かる」「メニューは上部：探さずに見つかる」。下に「個性は中身で出し、操作の『型』は慣習にそろえる」。" width="2400" height="1500" decoding="async">
+          <figcaption>同じ中身でも、ロゴ・リンク・メニューを見慣れた位置と見た目にそろえるだけで、迷わず使えるサイトになります。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p><strong>ヤコブの法則</strong>は、ユーザビリティ研究者のヤコブ・ニールセン（Jakob Nielsen）が2000年に示した考え方です。「ユーザーは、ほとんどの時間をほかのサイトで過ごしている。だから、自分のサイトもすでに知っているほかのサイトと同じように動くことを好む」というものです。</p>
+<p>人は、見慣れた製品で身につけた「こう動くはず」という予想（メンタルモデル）を、似た見た目の別の製品にも持ち込みます。既存の型にそろえれば、使い方を覚え直す手間がなくなり、本来の目的に集中できます（Yablonski『Laws of UX』）。</p>
+<p>ニールセンは、見た目だけでなく、用語やラベル、操作の流れ、情報の構造まで、独自性を控えるべきだと述べています。個性は中身で出し、操作の「型」は慣習に従う、というのが要点です。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の左（悪い例）：ロゴを中央に置き、メニューを右下の丸いボタンにまとめ、リンクを下線のない黒字にした独自のレイアウトです。おしゃれに見えても、どこを押せばトップに戻れるか、どれがリンクかを探させてしまいます。</p>
+<p>図の右（良い例）：ロゴは左上（押すとトップへ）、メニューは上部、リンクは色と下線で示す、見慣れた型です。</p>
+<p>NN/g の Whitenton（2016）は、ロゴをページの中央に置くと、左上に置いた場合に比べて、トップページに戻るのが約6倍難しくなると報告しています。（図の画面は説明用の架空のサイトです）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究室サイトや研究者ページを見直すときは、<strong>ロゴ（サイト名）は左上でトップへのリンク、メニューは上部、リンクは色と下線</strong>、の3点を確かめてください。</p>
+<p>スライドでも同じです。見出しの位置やページ番号、凡例の置き場所は、聞き手が見慣れた位置で毎回そろえます。工夫は内容に使い、「型」で迷わせないようにします。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.nngroup.com/articles/end-of-web-design/">End of Web Design</a>
+            <span class="source-meta">Jakob Nielsen · 2000</span>
+            <span class="source-url">https://www.nngroup.com/articles/end-of-web-design/</span>
+            <span class="source-note">Nielsen Norman Group。Jakob&#x27;s Law of the Internet User Experience の初出。見た目・用語・操作・情報構造の独自性を控えるべきという主張</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://lawsofux.com/jakobs-law/">Jakob&#x27;s Law</a>
+            <span class="source-meta">Jon Yablonski</span>
+            <span class="source-url">https://lawsofux.com/jakobs-law/</span>
+            <span class="source-note">Laws of UX。メンタルモデルを持ち込むこと、既存のモデルを活かす利点</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.nngroup.com/articles/centered-logos/">Centered Logos Hurt Website Navigation</a>
+            <span class="source-meta">Kathryn Whitenton · 2016</span>
+            <span class="source-url">https://www.nngroup.com/articles/centered-logos/</span>
+            <span class="source-note">Nielsen Norman Group。中央のロゴは左上に比べてトップに戻るのが約6倍難しい</span>
+          </li>
+        </ol>
+      </section>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="030.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第30回 比例インクの原則</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
