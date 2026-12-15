@@ -640,6 +640,10 @@ def document(
   <meta property="og:type" content="{esc(og_type)}">{published_tag}{section_tag}
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="{esc(asset_prefix)}favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="{esc(asset_prefix)}manifest.webmanifest">
+  <link rel="apple-touch-icon" href="{esc(asset_prefix)}home-192.png">
+  <link rel="stylesheet" href="{esc(asset_prefix)}home-add.css">
+  <script defer src="{esc(asset_prefix)}home-add.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">{robots_tag}{prev_tag}{next_tag}
@@ -868,6 +872,7 @@ def render_lesson(
 {render_sources(lesson["sources"])}
         </ol>
       </section>
+      <div id="home-add" hidden></div>
       {render_pager(prev_lesson, next_lesson)}
     </article>
   </main>
