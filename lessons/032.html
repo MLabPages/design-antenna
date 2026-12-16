@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第32回 見出しの改行位置｜デザインアンテナ</title>
+  <meta name="description" content="日本語の見出しは字数で折り返さず、文節（意味の切れ目）で改行すると、ひと目で読めて形も整います。">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/032">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第32回 見出しの改行位置｜デザインアンテナ">
+  <meta property="og:description" content="日本語の見出しは字数で折り返さず、文節（意味の切れ目）で改行すると、ひと目で読めて形も整います。">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/032">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:section" content="タイポグラフィ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../home-192.png">
+  <link rel="stylesheet" href="../home-add.css">
+  <script defer src="../home-add.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="031.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">32</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-16">2026年12月16日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">タイポグラフィ</span></p>
+        <h1 class="lesson-title">見出しの改行位置</h1>
+        <p class="title-en" lang="en">Phrase-Aware Line Breaking</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/032.png" alt="見出しの改行位置の図。同じスライドの見出し「身体経験がイノベーションの知覚に与える影響を探る」を2通りに組んでいる。左「×自動の折り返しまかせ」は「身体経験がイノベーショ／ンの知覚に与える影響を／探る」と折り返され、「ショ」「ン」と「探る」が赤くハイライトされている。注記は「単語の途中で切れる：『イノベーショ／ン』で読みがつまずく」「最後の行が2文字だけ：『探る』が取り残され、形が不安定」。右「○文節で改行」は「身体経験が／イノベーションの知覚に／与える影響を探る」。注記は「意味のまとまりで切る」「行の長さを整える：短い行が取り残されない」。下に「見出しは、字数ではなく『意味の切れ目』で改行する」。" width="2400" height="1500" decoding="async">
+          <figcaption>同じ見出しでも、文節の切れ目で改行するだけで、1行ずつ意味が取れる見出しになります。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>日本語は単語のあいだにスペースがないため、ソフトは<strong>どの文字のあいだでも</strong>行を折り返します。本文ならそれでかまいませんが、見出しのような短く大きな文字だと、単語の途中で切れたり、最後の行に1〜2文字だけ残ったりして、読みにくく見えます。</p>
+<p>そこで見出しは、<strong>文節（意味のまとまり）の切れ目で改行</strong>し、行の長さもそろえます。Chrome の開発者向け解説も、見出しのような短い文では単語の途中での折り返しは望ましくないとして、自然な句の切れ目で折り返す CSS の word-break: auto-phrase を紹介しています（Chrome 119 から、日本語向け）。</p>
+<p>同じ考え方は、Google が公開している、機械学習で文節を区切るオープンソースのツール <a href="https://github.com/google/budoux">BudouX</a> にも使われています。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の左（悪い例）：枠の幅にまかせて折り返したため、「イノベーショ／ン」と単語の途中で切れ、最後の行に「探る」の2文字だけが残っています。</p>
+<p>図の右（良い例）：「身体経験が／イノベーションの知覚に／与える影響を探る」と文節で改行しました。1行ずつ意味が取れ、短い行も取り残されません。（見出しの文は説明用の例です）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>スライドや発表資料の見出しは、自動の折り返しにまかせず、<strong>文節の切れ目で自分で改行</strong>を入れてください。フォントサイズや枠の幅を変えたら、改行位置も見直します。</p>
+<p>研究サイトなら、ページを lang=&quot;ja&quot; にしたうえで、見出しに word-break: auto-phrase; と、行の長さをそろえる text-wrap: balance; を指定します。対応していないブラウザでは、ふつうの折り返しになるだけです。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://developer.chrome.com/blog/css-i18n-features">New CSS features for internationalization (Japanese phrase line breaking: word-break: auto-phrase)</a>
+            <span class="source-meta">Chrome for Developers</span>
+            <span class="source-url">https://developer.chrome.com/blog/css-i18n-features</span>
+            <span class="source-note">Chrome 119 から word-break: auto-phrase で日本語の文節改行。lang=&quot;ja&quot; の指定が必要</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://developer.mozilla.org/en-US/docs/Web/CSS/word-break">word-break</a>
+            <span class="source-meta">MDN Web Docs</span>
+            <span class="source-url">https://developer.mozilla.org/en-US/docs/Web/CSS/word-break</span>
+            <span class="source-note">auto-phrase は、言語ごとの解析で自然な句の途中で折り返さないようにする値（試験的）</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://github.com/google/budoux">BudouX</a>
+            <span class="source-meta">Google</span>
+            <span class="source-url">https://github.com/google/budoux</span>
+            <span class="source-note">機械学習で文節を区切る、改行位置の調整ツール（オープンソース）</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://developer.chrome.com/docs/css-ui/css-text-wrap-balance">CSS text-wrap: balance</a>
+            <span class="source-meta">Chrome for Developers</span>
+            <span class="source-url">https://developer.chrome.com/docs/css-ui/css-text-wrap-balance</span>
+            <span class="source-note">見出しなどの行の長さをブラウザがそろえる指定</span>
+          </li>
+        </ol>
+      </section>
+      <div id="home-add" hidden></div>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="031.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第31回 ヤコブの法則</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
