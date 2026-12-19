@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第35回 段階的開示｜デザインアンテナ</title>
+  <meta name="description" content="最初から全項目を並べるのではなく、よく使う最小限だけを先に見せ、詳細は求められたときだけ開く情報設計の原則です…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/035">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第35回 段階的開示｜デザインアンテナ">
+  <meta property="og:description" content="最初から全項目を並べるのではなく、よく使う最小限だけを先に見せ、詳細は求められたときだけ開く情報設計の原則です…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/035">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-19">
+  <meta property="article:section" content="情報デザイン">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../home-192.png">
+  <link rel="stylesheet" href="../home-add.css">
+  <script defer src="../home-add.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="034.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">35</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-19">2026年12月19日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">情報デザイン</span></p>
+        <h1 class="lesson-title">段階的開示</h1>
+        <p class="title-en" lang="en">Progressive Disclosure</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/035.png" alt="段階的開示（Progressive Disclosure）の悪い例と良い例の比較図。左は論文データベース検索画面で10項目すべてが初期表示されて煩雑になっている例、右は第1階層にキーワード・出版年・検索ボタンだけを置き、詳細な絞り込み条件を第2階層の開閉ボタンにまとめた例を示している。" width="2400" height="1560" decoding="async">
+          <figcaption>左：10項目すべてを最初から並べた例／右：頻度の高い項目だけを第1階層に残し、専門的な絞り込みを第2階層にまとめた例（画面は説明用の架空例）</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>段階的開示（Progressive Disclosure）は、最初からすべての情報や操作を画面に並べるのではなく、<strong>もっとも重要でよく使うものだけを先に見せ、専門的・補助的な機能や詳細は求められたときだけ表示する</strong>情報設計の原則です。</p>
+<p>ヤコブ・ニールセン（Jakob Nielsen, 2006）は、段階的開示によってユーザビリティの5要素のうち「学習しやすさ（learnability）」「操作効率（efficiency）」「エラー率（error rate）」の3つが改善すると述べています。初心者にとっては不要な選択肢によるミスや迷いが減り、熟練者にとっても毎回長い一覧を読み飛ばす手間が省けます。</p>
+<p>うまく設計するためのポイントは2つあります。第1に、<strong>初期画面と第2階層の切り分け</strong>を正しく行うこと（よく使う操作を隠しすぎず、初期画面に詰め込みすぎない）。第2に、<strong>開くためのボタンやリンクに「開くと何が出てくるか」が伝わる明確なラベル</strong>を付けることです。なお、階層が3段階以上になるとユーザーが現在地を見失いやすいため、実務では<strong>原則2段階まで</strong>に収めるのがよいとされています。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の左（悪い例）：論文データベースの検索画面で、キーワード欄のすぐ下に「出版年」「言語」「査読の有無」「ファイル形式」「引用数の下限」「並び順」「除外キーワード」「著者所属機関」「オープンアクセスのみ」など10項目すべてを最初から並べた例です。ふつうに検索したいだけの人にも情報量が多く、よく使う検索欄が細かい条件に埋もれてしまいます。</p>
+<p>図の右（良い例）：初期画面（<strong>第1階層</strong>）には「キーワード」と「出版年（任意）」など頻度の高い最小限だけを置き、専門的な条件は「▸ 詳細な絞り込み（言語・査読・形式）」の開閉ボタン（<strong>第2階層</strong>）にまとめました。必要な人だけが1クリックで展開できます。（図中の画面は説明用の架空例です）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究サイトやWebアプリ、授業で作るアプリの画面で「項目が増えてごちゃついてきた」と感じたら、<strong>多くの人が毎回使う項目だけを初期表示に残し、残りは1段階の開閉（Webなら HTML の `&lt;details&gt;` と `&lt;summary&gt;` 要素）に収めて</strong>みてください。</p>
+<p>そのとき、開くボタンの文言は「その他」や「詳細」だけにせず、<strong>「詳細な絞り込み（言語・査読・形式）」のように中身が想像できる具体的なラベル</strong>にすると迷わず使ってもらえます。発表スライドでも、本編には結論と主要データだけを載せ、分析の細部や補足表はバックアップスライド（付録）に分けると、同じ効果が得られます。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.nngroup.com/articles/progressive-disclosure/">Progressive Disclosure</a>
+            <span class="source-meta">Jakob Nielsen (Nielsen Norman Group) · 2006</span>
+            <span class="source-url">https://www.nngroup.com/articles/progressive-disclosure/</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/">Disclosure (Show/Hide) Pattern (ARIA Authoring Practices Guide)</a>
+            <span class="source-meta">W3C WAI</span>
+            <span class="source-url">https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details">&lt;details&gt;: HTML details disclosure element</a>
+            <span class="source-meta">MDN Web Docs</span>
+            <span class="source-url">https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details</span>
+          </li>
+        </ol>
+      </section>
+      <div id="home-add" hidden></div>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="034.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第34回 ホワイトスペース（余白）</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
