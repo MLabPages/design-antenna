@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第39回 等幅数字とプロポーショナル数字｜デザインアンテナ</title>
+  <meta name="description" content="表や統計値では各数字の幅をそろえた「等幅数字（Tabular Figures）」を使うと、桁と小数点が縦にぴた…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/039">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第39回 等幅数字とプロポーショナル数字｜デザインアンテナ">
+  <meta property="og:description" content="表や統計値では各数字の幅をそろえた「等幅数字（Tabular Figures）」を使うと、桁と小数点が縦にぴた…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/039">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:section" content="タイポグラフィ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../home-192.png">
+  <link rel="stylesheet" href="../home-add.css">
+  <script defer src="../home-add.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="038.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">39</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-25">2026年12月25日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">タイポグラフィ</span></p>
+        <h1 class="lesson-title">等幅数字とプロポーショナル数字</h1>
+        <p class="title-en" lang="en">Tabular &amp; Proportional Figures</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/039.png" alt="等幅数字とプロポーショナル数字（Tabular &amp; Proportional Figures）の比較図。左の悪い例では、架空の消費者調査の集計表にプロポーショナル数字を使っており、1の多い行と8や0の多い行で幅が変わるため、右揃えにしてもカンマと小数点の位置が左右にガタガタにずれている。右の良い例では、同じ表を等幅数字（tabular-nums）で組んでおり、カンマ・小数点・各桁が縦一直線にそろっている。下段では1111と8888の4桁を1文字ずつ枠で囲んで拡大し、プロポーショナル数字では幅が大きくずれるのに対し、等幅数字ではぴったり同幅になることを示している。" width="2400" height="1507" decoding="async">
+          <figcaption>左（悪い例）はプロポーショナル数字のため右揃えでもカンマと小数点がずれる。右（良い例）は等幅数字（tabular-nums）で桁と小数点が縦一直線にそろう（説明用の架空例）。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>数字の字形には、文字ごとに幅が異なる<strong>「プロポーショナル数字（Proportional Figures）」</strong>と、0〜9のすべての数字が同じ幅で設計された<strong>「等幅数字（Tabular Figures）」</strong>があります。</p>
+<p>プロポーショナル数字は、`1` が細く `8` や `0` が広いため、文章の中に混ぜたときの見た目やリズムが自然になります。一方、表・統計結果・価格・カウントダウンのように<strong>数字を縦に並べて比較する場面</strong>では、プロポーショナル数字のままだと右揃えにしても桁や小数点の位置が左右にずれ、大小の比較に余計な視線移動が生じてしまいます。</p>
+<p>等幅数字（OpenType機能 `tnum`、CSSでは `font-variant-numeric: tabular-nums`）を使うと、すべての数字が同じ幅のマスに収まるため、<strong>一の位・十の位・小数点が縦一直線にそろい、数値を上から下へ素早くスキャンできます</strong>。本文ではプロポーショナル数字、表や数値データでは等幅数字を使い分けるのがタイポグラフィの基本です。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の左（悪い例）：架空の消費者調査の集計表で、プロポーショナル数字（各数字の幅が異なる設定）を使っています。`1` が多い行（`1,111` や `11.1%`）と `8` や `0` が多い行（`8,880` や `38.8%`）で横幅が大きく変わるため、右揃えにしてもカンマ・小数点・桁の縦ラインがガタガタにずれ、一目で大小を比べにくくなります。</p>
+<p>図の右（良い例）：まったく同じ数値を、等幅数字（`tabular-nums`）＋右揃えで組んでいます。`1` も `8` も同じ幅のグリッドに収まるため、回答数・購入意向・平均値（小数点）のすべての桁が縦一直線にそろい、上から下へ視線を落とすだけで値の大小や差が瞬時に読み取れます。下部には、同じ4桁（`1111` と `8888`）の幅の違いを拡大して示しています。（表中の数値は説明用の架空例です）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究サイトやダッシュボードの表・統計数値には、CSSで <strong>`font-variant-numeric: tabular-nums;`</strong> を1行足してみてください（主要ブラウザで2020年から広く対応しています）。</p>
+<p>PowerPointや論文の表でも、数字の列は<strong>必ず右揃え（または小数点揃え）</strong>にしたうえで、等幅数字を標準で備えた書体（Roboto、Noto Sans JP、游ゴシック、Helvetica Neueなど）や等幅数字設定を選ぶだけで、回帰分析表や集計表の見やすさが一段と引き締まります。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://fonts.google.com/knowledge/introducing_type/understanding_numerals">Understanding numerals（Google Fonts Knowledge）</a>
+            <span class="source-meta">Google Fonts</span>
+            <span class="source-url">https://fonts.google.com/knowledge/introducing_type/understanding_numerals</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric">font-variant-numeric CSS property</a>
+            <span class="source-meta">MDN Web Docs</span>
+            <span class="source-url">https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://www.w3.org/TR/css-fonts-4/">CSS Fonts Module Level 4</a>
+            <span class="source-meta">W3C</span>
+            <span class="source-url">https://www.w3.org/TR/css-fonts-4/</span>
+          </li>
+          <li>
+            <span class="source-title">The Elements of Typographic Style</span>
+            <span class="source-meta">Robert Bringhurst · 2004</span>
+            <span class="source-note">Hartley &amp; Marks（初版1992年）</span>
+          </li>
+        </ol>
+      </section>
+      <div id="home-add" hidden></div>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="038.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第38回 視覚エンコーディングの精度</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
