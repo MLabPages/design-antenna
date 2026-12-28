@@ -204,7 +204,7 @@ notes(x1, ry1 + 30, [
 ], ACC)
 
 # フッター
-T(72, 990, '※図中の調査内容は説明用の架空例　出典：Mark Boulton (2007) "Whitespace" (A List Apart) / Chaparro et al.', F(reg, 20), MUTE)
+T(72, 990, '※図中の調査内容は説明用の架空例　出典：Mark Boulton (2007) "Whitespace" (A List Apart) / Chaparro et al. (2004)', F(reg, 20), MUTE)
 
 img.save(OUT, 'PNG', optimize=True)
 print('saved', OUT, img.size)
