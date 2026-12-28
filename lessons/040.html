@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第40回 系列位置効果｜デザインアンテナ</title>
+  <meta name="description" content="並んだ項目のうち、最初と最後は記憶に残りやすく、真ん中は埋もれやすい。いちばん伝えたいことは先頭と末尾に置きま…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/040">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第40回 系列位置効果｜デザインアンテナ">
+  <meta property="og:description" content="並んだ項目のうち、最初と最後は記憶に残りやすく、真ん中は埋もれやすい。いちばん伝えたいことは先頭と末尾に置きま…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/040">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-28">
+  <meta property="article:section" content="UXの法則">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../home-192.png">
+  <link rel="stylesheet" href="../home-add.css">
+  <script defer src="../home-add.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="039.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">40</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2026-12-28">2026年12月28日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">UXの法則</span></p>
+        <h1 class="lesson-title">系列位置効果</h1>
+        <p class="title-en" lang="en">Serial Position Effect</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/040.png" alt="系列位置効果（Serial Position Effect）の図。左は並び順と思い出しやすさの関係を示すU字型の概念図で、1番目と7番目の点が高く緑色、真ん中の4番目の点が最も低く赤色で「真ん中は埋もれやすい」と書かれ、左端に初頭効果、右端に新近効果の帯がある。右上の悪い例は「まとめ」スライドで、結論「体験が満足を高めた」が7項目の4番目にほかと同じ見た目で置かれている。右下の良い例では、1行目に「結論：体験が満足を高めた」、7行目に「もう一度：体験が満足を高める」を緑の帯で強調している。" width="2400" height="1635" decoding="async">
+          <figcaption>左はU字型の概念図（実験の数値ではありません）。右上（悪い例）は結論が真ん中に埋もれたスライド、右下（良い例）は結論を最初に置き、最後にくり返したスライド（説明用の架空例）。</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>人は、リストや話の流れの中で<strong>最初の方の項目と最後の方の項目をよく覚えていて、真ん中は忘れやすい</strong>傾向があります。これを系列位置効果と呼びます。用語はヘルマン・エビングハウスによるもので、最初が残りやすいことを<strong>初頭効果（primacy effect）</strong>、最後が残りやすいことを<strong>新近効果（recency effect）</strong>と言います。</p>
+<p>心理学では、Murdock（1962）が単語リストの自由再生実験でこのU字型の曲線を示しました。Glanzer &amp; Cunitz（1966）は、リストのあとに別の作業をはさんで思い出すのを遅らせると、末尾の優位（新近効果）は弱まり、先頭の優位は残ることを報告しています。末尾の強さは「直後」にこそ効く、ということです。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の左は、並び順と思い出しやすさの関係を示した概念図です（実験の数値ではありません）。</p>
+<p>図の右上（悪い例）：研究発表の「まとめ」スライドで、いちばん伝えたい結論が7項目の4番目に、ほかの項目と同じ見た目で置かれています。聞き手の記憶に残りにくい「谷」の位置です。</p>
+<p>図の右下（良い例）：同じ内容で、結論を1行目に置き、最後の行でもう一度ひとことで言い直しています。補足は真ん中にまとめました。Laws of UX も、重要度の低い項目をリストの真ん中に置き、主要な操作をナビゲーションの左右両端に置くことを勧めています。（スライドの中身は説明用の架空例です）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>次に作るスライドやWebページのリストを見直して、<strong>いちばん大事な項目を1番目に、2番目に大事なことを最後に</strong>並べ替えてみてください。</p>
+<p>発表全体でも同じで、冒頭で結論を言い、最後のスライドで同じ結論をくり返すと、聞き手に持ち帰ってもらいやすくなります。研究サイトのメニューなら、よく使われる項目を左右の両端に置くのが目安です。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://lawsofux.com/serial-position-effect/">Serial Position Effect（Laws of UX）</a>
+            <span class="source-meta">Jon Yablonski</span>
+            <span class="source-url">https://lawsofux.com/serial-position-effect/</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1037/h0045106">The serial position effect of free recall</a>
+            <span class="source-meta">B. B. Murdock · 1962</span>
+            <span class="source-url">https://doi.org/10.1037/h0045106</span>
+            <span class="source-note">Journal of Experimental Psychology, 64(5), 482–488</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://doi.org/10.1016/S0022-5371(66)80044-0">Two storage mechanisms in free recall</a>
+            <span class="source-meta">Murray Glanzer &amp; Anita R. Cunitz · 1966</span>
+            <span class="source-url">https://doi.org/10.1016/S0022-5371(66)80044-0</span>
+            <span class="source-note">Journal of Verbal Learning and Verbal Behavior, 5(4), 351–360</span>
+          </li>
+        </ol>
+      </section>
+      <div id="home-add" hidden></div>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="039.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第39回 等幅数字とプロポーショナル数字</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
