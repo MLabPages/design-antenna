@@ -1347,6 +1347,43 @@
       "image": "images/040.png",
       "imageAlt": "系列位置効果（Serial Position Effect）の図。左は並び順と思い出しやすさの関係を示すU字型の概念図で、1番目と7番目の点が高く緑色、真ん中の4番目の点が最も低く赤色で「真ん中は埋もれやすい」と書かれ、左端に初頭効果、右端に新近効果の帯がある。右上の悪い例は「まとめ」スライドで、結論「体験が満足を高めた」が7項目の4番目にほかと同じ見た目で置かれている。右下の良い例では、1行目に「結論：体験が満足を高めた」、7行目に「もう一度：体験が満足を高める」を緑の帯で強調している。",
       "imageCaption": "左はU字型の概念図（実験の数値ではありません）。右上（悪い例）は結論が真ん中に埋もれたスライド、右下（良い例）は結論を最初に置き、最後にくり返したスライド（説明用の架空例）。"
+    },
+    {
+      "number": 41,
+      "date": "2026-12-29",
+      "title": "コヒーレンス原則",
+      "titleEn": "Coherence Principle",
+      "category": "プレゼン・スライドのデザイン",
+      "summary": "本題の理解に要らない飾りや小ネタは、足すより削るほうが伝わる。スライドの要素は「消したら理解が減るか」で選びます。",
+      "what": "スライドや資料に、**本題の理解に必要のない言葉・絵・音を入れないほうが、人はよく学べる**という考え方です。教育心理学者リチャード・E・メイヤーらのマルチメディア学習研究で「コヒーレンス原則（一貫性原則）」と呼ばれ、Mayer & Fiorella（2014）は、余計なものに注意と処理を取られる「外在的な処理」を減らすための原則の一つとして整理しています。\n\nとくに問題になるのが、面白いけれど本題とは関係のない**誘惑的詳細（seductive details）**です。Harp & Mayer（1998）は、科学の説明文に興味を引く無関係な文章や挿絵を足すと、内容の想起や問題解決（応用）の成績が下がることを報告しました。Rey（2012）のメタ分析も、誘惑的詳細が学習成績を下げる傾向をまとめています。",
+      "example": "図の上（悪い例）：「研究結果」のスライドに、①内容と関係のない風景のイメージ写真、②立体効果と濃い罫線のついた小さな棒グラフ、③「調査の日は雨でした」というこぼれ話と星の飾りが並んでいます。目は飾りに引っぱられ、肝心のグラフは小さく読みにくくなっています。\n\n図の下（良い例）：同じ結果を、結論を言い切る見出し「体験した人ほど、満足度が高い」と、平らな横棒グラフ2本だけで示しています。色は強調したい「体験あり」の1本だけに使いました。（スライドの中身とデータは説明用の架空例です）",
+      "tip": "次のスライドを1枚選び、要素を1つずつ指さして**「これを消したら、聞き手の理解は減るか？」**と自問してみてください。減らないもの（飾りの写真、クリップアート、背景のグラデーション、グラフの立体効果、本題と関係のない小ネタ）は削ります。\n\n場を和ませる小ネタを入れたいときは、スライドに載せて説明と混ぜず、区切りのよいところで口頭で話す程度にしておくとよいでしょう。",
+      "sources": [
+        {
+          "title": "Principles for Reducing Extraneous Processing in Multimedia Learning: Coherence, Signaling, Redundancy, Spatial Contiguity, and Temporal Contiguity Principles",
+          "author": "Richard E. Mayer & Logan Fiorella",
+          "year": "2014",
+          "url": "https://doi.org/10.1017/CBO9781139547369.015",
+          "note": "R. E. Mayer (Ed.), The Cambridge Handbook of Multimedia Learning (2nd ed.), pp. 279–315, Cambridge University Press"
+        },
+        {
+          "title": "How seductive details do their damage: A theory of cognitive interest in science learning",
+          "author": "Shannon F. Harp & Richard E. Mayer",
+          "year": "1998",
+          "url": "https://doi.org/10.1037/0022-0663.90.3.414",
+          "note": "Journal of Educational Psychology, 90(3), 414–434"
+        },
+        {
+          "title": "A review of research and a meta-analysis of the seductive detail effect",
+          "author": "Günter Daniel Rey",
+          "year": "2012",
+          "url": "https://doi.org/10.1016/j.edurev.2012.05.003",
+          "note": "Educational Research Review, 7(3), 216–237"
+        }
+      ],
+      "image": "images/041.png",
+      "imageAlt": "コヒーレンス原則（Coherence Principle）の悪い例と良い例のスライド比較図。上の悪い例は紫からオレンジのグラデーション背景に「★研究結果★」の見出し、①内容と関係のない山と太陽のイメージ写真、②立体効果と濃い罫線のついた小さな棒グラフ、③「調査の日はあいにくの雨でした…」というこぼれ話の枠と星の飾りが並ぶ。下の良い例は白い背景に「体験した人ほど、満足度が高い」という見出しと、灰色の「体験なし」と緑の「体験あり」の横棒2本だけ。下に「結論を見出しに」「必要なグラフだけ」「色は強調したい1本に」とある。",
+      "imageCaption": "上（悪い例）は飾りの写真・立体グラフ・こぼれ話が本題を押しのけたスライド、下（良い例）は結論の見出しと必要なグラフだけを残したスライド（説明用の架空例）。"
     }
   ]
 }
