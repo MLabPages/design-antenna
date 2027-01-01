@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data/lessons.json から scripts/build.py が生成。手で編集しない。 -->
+  <title>第44回 リンクは行き先がわかる言葉に｜デザインアンテナ</title>
+  <meta name="description" content="「こちら」「詳しくはこちら」だけのリンクは、拾い読みされると行き先がわかりません。リンクの文字そのものに行き先…">
+  <link rel="canonical" href="https://design-antenna.mlabcraft.com/lessons/044">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="デザインアンテナ">
+  <meta property="og:title" content="第44回 リンクは行き先がわかる言葉に｜デザインアンテナ">
+  <meta property="og:description" content="「こちら」「詳しくはこちら」だけのリンクは、拾い読みされると行き先がわかりません。リンクの文字そのものに行き先…">
+  <meta property="og:url" content="https://design-antenna.mlabcraft.com/lessons/044">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:section" content="アクセシビリティ">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../home-192.png">
+  <link rel="stylesheet" href="../home-add.css">
+  <script defer src="../home-add.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+JP:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap">
+  <link rel="prev" href="043.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-lesson">
+  <a class="skip" href="#main">本文へ</a>
+  <div class="topline" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="../index.html">
+        <svg class="mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M16 22.4V13"/>
+    <path d="M10.1 15.1a7.4 7.4 0 0 1 11.8 0"/>
+    <path d="M6.3 11.2a12.4 12.4 0 0 1 19.4 0"/>
+  </g>
+  <circle cx="16" cy="24.5" r="1.9" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-en" lang="en">Design Antenna</span>
+          <span class="brand-ja">デザインアンテナ</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="サイト">
+        <a href="../index.html">目次</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="wrap lesson">
+      <header class="lesson-head">
+        <p class="issue"><span class="issue-affix">第</span><span class="issue-num">44</span><span class="issue-affix">回</span></p>
+        <p class="lesson-meta"><time datetime="2027-01-01">2027年1月1日</time><span class="sep" aria-hidden="true">·</span><span class="lesson-cat">アクセシビリティ</span></p>
+        <h1 class="lesson-title">リンクは行き先がわかる言葉に</h1>
+        <p class="title-en" lang="en">Link Purpose</p>
+      </header>
+      <figure class="figure">
+          <img src="../images/044.png" alt="リンク文字の悪い例と良い例の比較図。上の悪い例は架空の研究室サイトの業績欄で、「2025年の論文PDFはこちら」「学会発表のスライドはこちら」「調査データの詳細は詳しくはこちら」と、リンクが「こちら」だけになっている。その下にリンクだけを読み上げた一覧があり、「こちら」「こちら」「詳しくはこちら」と並んで行き先がわからない。下の良い例は、リンクが「論文PDF（2025年・紀要）」「学会発表スライド（2024年・秋季大会）」「調査データの一覧と使い方」となっていて、リンク一覧でも行き先がわかる。" width="1800" height="2700" decoding="async">
+          <figcaption>上（悪い例）はリンクが「こちら」だけで、リンク一覧にすると行き先がわからない。下（良い例）はリンクの文字に行き先を書いたので、リンクだけ読んでも伝わる。（架空の例）</figcaption>
+        </figure>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">01</span>どういう知識か</h2>
+        <div class="prose">
+          <p>Webのアクセシビリティの国際基準 <strong>WCAG</strong> には、達成基準 <strong>2.4.4「リンクの目的（コンテキスト内）」</strong>があります。いちばん基本のレベルAの基準で、目標は「それぞれのリンクが何をするのか、利用者にわかること」です。</p>
+<p>スクリーンリーダーには、ページ内の<strong>リンクだけを一覧にして読み上げる</strong>機能があります。キーボードの Tab キーでリンクからリンクへ移動する人もいます。どちらも、リンクの前後の文は読まれず、<strong>リンクの文字だけ</strong>を手がかりに選ぶことになります。そのため W3C の解説は、できるだけ<strong>前後の文脈がなくても目的がわかるリンク文字</strong>にするよう勧めています。</p>
+<p>アクセシビリティの情報を発信している WebAIM も、「click here（こちら）」「here」「more」「read more（続きを読む）」のような<strong>情報のないリンク文字は避けましょう</strong>としています。「こちらをクリックして今日の天気を見る」は「今日の天気」と短くできる、という例も挙げています。目で拾い読みする人にとっても、行き先が書かれたリンクは見つけやすくなります。</p>
+        </div>
+      </section>
+      <section class="block">
+        <h2><span class="idx" aria-hidden="true">02</span>具体例</h2>
+        <div class="prose">
+          <p>図の上（悪い例）：研究室サイトの業績欄で、「2025年の論文PDFはこちら」のように、リンクが「こちら」だけになっています。リンクだけを読み上げると「こちら、こちら、詳しくはこちら」となり、どれが論文でどれがスライドなのかわかりません。</p>
+<p>図の下（良い例）：「論文PDF（2025年・紀要）」のように、リンクの文字そのものに行き先を書きました。リンクだけを読んでも、どこへ行くのかがわかります。（図は説明用の架空の例です）</p>
+        </div>
+      </section>
+      <section class="block tip">
+        <h2><span class="idx" aria-hidden="true">03</span>今日から使えるひとこと</h2>
+        <blockquote>
+          <p>研究室サイトや授業ページの「<strong>こちら</strong>」「<strong>詳しくは</strong>」「<strong>PDF</strong>」だけのリンクを探して、<strong>リンクにする範囲を行き先の名前に</strong>変えてみてください。たとえば「論文は〈こちら〉」とせず、「〈論文PDF（2025年・紀要）〉」のようにリンクにします（〈 〉がリンクの範囲）。</p>
+<p>PDF や動画など、開くと重いものは「（PDF）」のように形式も添えると親切です。長いURLをそのままリンクにするより、読める名前をつけましょう。</p>
+        </blockquote>
+      </section>
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典</h2>
+        <ol>
+          <li>
+            <a class="source-title" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html">Understanding SC 2.4.4: Link Purpose (In Context) (Level A)</a>
+            <span class="source-meta">W3C Web Accessibility Initiative</span>
+            <span class="source-url">https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html</span>
+          </li>
+          <li>
+            <a class="source-title" href="https://webaim.org/techniques/hypertext/link_text">Links and Hypertext: Link Text and Appearance</a>
+            <span class="source-meta">WebAIM</span>
+            <span class="source-url">https://webaim.org/techniques/hypertext/link_text</span>
+          </li>
+        </ol>
+      </section>
+      <div id="home-add" hidden></div>
+      <nav class="pager" aria-label="前後の回">
+      <div class="pager-slot">
+        <a class="pager-link" href="043.html">
+          <span class="pager-label">前の回</span>
+          <span class="pager-title">第43回 ハリー・ベックの路線図</span>
+        </a>
+      </div>
+      <div class="pager-slot pager-next">
+        <p class="pager-none">
+          <span class="pager-label">次の回</span>
+          <span class="pager-title">これが最新の回です</span>
+        </p>
+      </div>
+    </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+      <div class="wrap">
+        <p class="footer-name"><a href="../index.html">デザインアンテナ</a></p>
+        <ul class="footer-notes">
+        <li>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</li>
+        <li>図はAIが書いたコードで描いています。</li>
+        </ul>
+      </div>
+    </footer>
+</body>
+</html>
